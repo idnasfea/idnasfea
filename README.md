@@ -40,31 +40,16 @@ I'm still discovering which path in technology suits me best, but cybersecurity,
 
 "Quietly learning, constantly experimenting, and building something better every day."
 
-## 🎯 ./interests.sh
+## 🎯 `./interests.sh`
 
 Things that spark my curiosity:
 
-<div align="center">
-
-Field
-
-What interests me
-
-🔐 Cybersecurity
-
-Understanding digital security and how systems are protected.
-
-🌐 Networking
-
-Exploring how devices and networks communicate.
-
-💻 Web Development
-
-Creating websites and bringing ideas to life.
-
-🧪 Experimentation
-
-Trying new technologies and discovering how things work.
+| 💜 Area of Interest | 🔍 What Interests Me |
+|:---:|:---|
+| 🔐 **Cybersecurity** | Understanding digital security and how systems are protected. |
+| 🌐 **Computer Networking** | Exploring how devices and networks communicate. |
+| 💻 **Web Development** | Creating websites and bringing ideas to life. |
+| 🧪 **Experimentation** | Trying new technologies and discovering how things work. |
 
 </div>
 
