@@ -154,18 +154,6 @@ I'm using GitHub to document my learning journey, experiment with ideas, and sho
 
 </div>
 
-## 📊 ./github-stats.sh
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=idnasfea&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=8B5CF6&text_color=FFFFFF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=idnasfea&layout=compact&theme=midnight-purple&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=FFFFFF" />
-
-<img width="80%" src="https://streak-stats.demolab.com?user=idnasfea&theme=midnight-purple&hide_border=true&background=00000000&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
-
-</div>
-
 ## 🧠 ./personality.txt
 
 Name       : Puteri Irdina Sofea
