@@ -176,11 +176,7 @@ I'm here to explore, experiment, improve, and see where this journey takes me.
 </a>
 
 <br/><br/>
-Thanks for visiting my profile! 💜
-
-Still learning. Still exploring. Still becoming.
-
-[ END OF TRANSMISSION ] 👾
+Thanks for visiting my profile! 👾
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer" width="100%" />
 
